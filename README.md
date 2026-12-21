@@ -100,3 +100,25 @@ mk(章节号, 章节名, 场景 1~6, 敌人 0~2, 说话人, 旁白, 台词, 提�
 3. 想在模拟器里用键盘：DevEco 模拟器需要把宿主键盘事件透传给应用；若模拟器不转发按键，用真机 + 蓝牙键盘，或直接用 2in1 模拟器验证（屏幕上的虚拟按键会自动隐藏）。
 
 如果启动时报 `ohpm 的开发态配置版本 / hvigor 的开发态配置版本不一致`，把根目录 `oh-package.json5` 和 `hvigor/hvigor-config.json5` 里的 `modelVersion` 改成与 IDE 提示一致的值即可。
+
+## 七、运行截图
+
+封面界面：
+
+![封面界面](docs/screenshots/cover.png)
+
+剧情选择界面：
+
+![剧情选择界面](docs/screenshots/story.png)
+
+关卡进行界面：
+
+![关卡进行界面](docs/screenshots/level.png)
+
+过关结算界面：
+
+![过关结算界面](docs/screenshots/ending.png)
+
+## 八、运行录屏
+
+实际运行录屏（1～2 分钟）：待补充网盘链接。

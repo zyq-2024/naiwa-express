@@ -1,0 +1,18 @@
+# ===== 构建输出 =====
+build/
+**/build/
+.cxx/
+oh_modules/
+hvigor-build/
+*.log
+*.tmp
+
+# ===== DevEco Studio / IDE =====
+.idea/
+.hvigor/
+*.iml
+local.properties
+
+# ===== 系统垃圾 =====
+.DS_Store
+Thumbs.db

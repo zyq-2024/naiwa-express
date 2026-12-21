@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "奶娃星际快递模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "奶娃星际快递 · 交互式剧情探索小游戏"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "奶娃星际快递"
+    }
+  ]
+}

@@ -16,3 +16,7 @@ local.properties
 # ===== 系统垃圾 =====
 .DS_Store
 Thumbs.db
+
+# 报告配图（仅用于Word报告，不入库）
+docs/arch.png
+docs/flow.png

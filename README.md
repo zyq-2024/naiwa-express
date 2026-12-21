@@ -121,4 +121,4 @@ mk(章节号, 章节名, 场景 1~6, 敌人 0~2, 说话人, 旁白, 台词, 提�
 
 ## 八、运行录屏
 
-实际运行录屏（1～2 分钟）：待补充网盘链接。
+实际运行录屏（1～2 分钟）：[naiwa-express-运行录屏.mp4](https://pan.baidu.com/s/1XM9erX_Hg_KQLZhw0Oztqg?pwd=s9fk)（提取码：s9fk）。
